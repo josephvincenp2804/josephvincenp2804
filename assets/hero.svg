@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#11111a" />
+      <stop offset="100%" stop-color="#0b1220" />
+    </linearGradient>
+
+    <radialGradient id="orbRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#e11d48" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f4f4f5" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="50%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="240" rx="28" />
+    </clipPath>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="240" fill="url(#bg)" />
+    <rect width="900" height="240" fill="url(#dotGrid)" />
+
+    <!-- Animated Aurora Orbs -->
+    <circle cx="170" cy="40" r="220" fill="url(#orbRose)">
+      <animate attributeName="cx" values="170;230;170" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="40;75;40" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="740" cy="200" r="240" fill="url(#orbSky)">
+      <animate attributeName="cx" values="740;680;740" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="200;160;200" dur="11s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="480" cy="120" r="190" fill="url(#orbViolet)">
+      <animate attributeName="r" values="185;225;185" dur="9s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Flowing ambient ribbon curves -->
+    <path d="M-40,185 C160,120 320,235 520,165 C700,100 810,175 940,115" stroke="url(#accentLine)" stroke-opacity="0.22" stroke-width="1.5" fill="none" />
+    <path d="M-40,205 C180,145 360,245 560,180 C720,125 820,190 940,138" stroke="url(#accentLine)" stroke-opacity="0.12" stroke-width="1" fill="none" />
+
+    <!-- Signature 11 emblem floating top-right -->
+    <g transform="translate(808, 36)" opacity="0.9">
+      <rect x="0" y="0" width="46" height="46" rx="14" fill="#18181b" fill-opacity="0.7" stroke="#ffffff" stroke-opacity="0.12" />
+      <rect x="15" y="11" width="6.5" height="24" rx="2" fill="#f43f5e" />
+      <rect x="24.5" y="11" width="6.5" height="24" rx="2" fill="#38bdf8" />
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(56, 46)">
+      <rect width="194" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
+      <circle cx="15" cy="13" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="27" y="17" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="0.4">CRAFTING LOCAL-FIRST TOOLS</text>
+    </g>
+
+    <!-- Main Heading -->
+    <text x="56" y="122" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">
+      Joseph Vincen P
+    </text>
+
+    <!-- Gradient underline swoosh -->
+    <rect x="56" y="138" width="128" height="4" rx="2" fill="url(#accentLine)" />
+
+    <!-- Subtitle -->
+    <text x="56" y="168" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
+      Full-Stack · Mobile · Cloud/DevOps — designing fast, privacy-first software
+    </text>
+
+    <!-- Subtle bottom tags -->
+    <g transform="translate(56, 188)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+      <text x="0" y="14" fill="#fda4af">Zero-Storage Web</text>
+      <text x="122" y="14" fill="#52525b">✦</text>
+      <text x="142" y="14" fill="#c4b5fd">Cross-Platform Mobile</text>
+      <text x="298" y="14" fill="#52525b">✦</text>
+      <text x="318" y="14" fill="#7dd3fc">Cloud Microservices</text>
+    </g>
+
+    <!-- Bottom subtle edge glow -->
+    <path d="M0,224 Q225,244 450,224 T900,224 L900,240 L0,240 Z" fill="url(#accentLine)" fill-opacity="0.14" />
+  </g>
+</svg>

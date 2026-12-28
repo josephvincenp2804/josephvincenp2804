@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" fill="none">
+  <defs>
+    <linearGradient id="pdfBg" x1="0" y1="0" x2="438" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181014" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="imgBg" x1="462" y1="0" x2="900" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1520" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <radialGradient id="pdfGlow" cx="88%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="imgGlow" cx="88%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="pdfClip"><rect x="0" y="0" width="438" height="186" rx="26" /></clipPath>
+    <clipPath id="imgClip"><rect x="462" y="0" width="438" height="186" rx="26" /></clipPath>
+  </defs>
+
+  <!-- PDF11 Showcase Card -->
+  <g clip-path="url(#pdfClip)">
+    <rect x="0" y="0" width="438" height="186" fill="url(#pdfBg)" />
+    <rect x="0" y="0" width="438" height="186" fill="url(#pdfGlow)" />
+    <rect x="0.75" y="0.75" width="436.5" height="184.5" rx="25.25" stroke="#f43f5e" stroke-opacity="0.28" stroke-width="1.5" />
+
+    <!-- PDF11 Logo Mark -->
+    <rect x="26" y="24" width="38" height="38" rx="11" fill="#fafafa" />
+    <rect x="38" y="33" width="5.5" height="20" rx="1.6" fill="#e11d48" />
+    <rect x="46" y="33" width="5.5" height="20" rx="1.6" fill="#09090b" />
+
+    <!-- Live Pill -->
+    <g transform="translate(332, 28)">
+      <rect width="80" height="24" rx="12" fill="#e11d48" fill-opacity="0.18" stroke="#fb7185" stroke-opacity="0.35" />
+      <circle cx="14" cy="12" r="3.2" fill="#10b981" />
+      <text x="24" y="16" fill="#fecdd3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">LIVE</text>
+    </g>
+
+    <text x="76" y="42" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">PDF<tspan fill="#fb7185">11</tspan></text>
+    <text x="76" y="59" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Zero-Storage PDF Suite · 8 Browser Tools</text>
+
+    <text x="26" y="96" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
+      Compress PDFs to an exact KB/MB target, merge, split,
+    </text>
+    <text x="26" y="114" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
+      convert, watermark &amp; encrypt — zero bytes uploaded.
+    </text>
+
+    <!-- Soft pill tags -->
+    <g transform="translate(26, 136)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="76" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="13" y="15.5" fill="#fda4af">Target KB</text>
+
+      <rect x="84" y="0" width="66" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="97" y="15.5" fill="#d4d4d8">Next.js</text>
+
+      <rect x="158" y="0" width="84" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="171" y="15.5" fill="#d4d4d8">TypeScript</text>
+
+      <rect x="250" y="0" width="52" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="264" y="15.5" fill="#d4d4d8">PWA</text>
+    </g>
+  </g>
+
+  <!-- IMG11 Showcase Card -->
+  <g clip-path="url(#imgClip)">
+    <rect x="462" y="0" width="438" height="186" fill="url(#imgBg)" />
+    <rect x="462" y="0" width="438" height="186" fill="url(#imgGlow)" />
+    <rect x="462.75" y="0.75" width="436.5" height="184.5" rx="25.25" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5" />
+
+    <!-- IMG11 Logo Mark -->
+    <rect x="488" y="24" width="38" height="38" rx="11" fill="#fafafa" />
+    <rect x="500" y="33" width="5.5" height="20" rx="1.6" fill="#0ea5e9" />
+    <rect x="508" y="33" width="5.5" height="20" rx="1.6" fill="#09090b" />
+
+    <!-- New Pill -->
+    <g transform="translate(794, 28)">
+      <rect width="80" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.18" stroke="#7dd3fc" stroke-opacity="0.35" />
+      <circle cx="14" cy="12" r="3.2" fill="#38bdf8" />
+      <text x="24" y="16" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">NEW</text>
+    </g>
+
+    <text x="538" y="42" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">IMG<tspan fill="#38bdf8">11</tspan></text>
+    <text x="538" y="59" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Zero-Storage Image Suite · 8 Browser Tools</text>
+
+    <text x="488" y="96" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
+      Target-KB image compression, HEIC/AVIF convert,
+    </text>
+    <text x="488" y="114" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5">
+      EXIF/GPS scrub, blur redact &amp; A4 passport sheets.
+    </text>
+
+    <!-- Soft pill tags -->
+    <g transform="translate(488, 136)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">
+      <rect x="0" y="0" width="76" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="13" y="15.5" fill="#7dd3fc">EXIF/GPS</text>
+
+      <rect x="84" y="0" width="72" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="97" y="15.5" fill="#d4d4d8">HEIC/AVIF</text>
+
+      <rect x="164" y="0" width="74" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="177" y="15.5" fill="#d4d4d8">A4 Sheet</text>
+
+      <rect x="246" y="0" width="60" height="24" rx="12" fill="#ffffff" fill-opacity="0.07" />
+      <text x="260" y="15.5" fill="#d4d4d8">Canvas</text>
+    </g>
+  </g>
+</svg>

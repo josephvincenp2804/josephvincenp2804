@@ -1,91 +1,103 @@
 <div align="center">
 
-# Hi, I'm Joseph Vincen P
+<img src="./assets/hero.svg" alt="Joseph Vincen P — Full-Stack, Mobile & Cloud/DevOps Developer" width="100%" />
 
-**Full-Stack, Mobile & Cloud/DevOps Developer**
+<br />
 
-Building fast web apps, cross-platform mobile apps, microservices, and zero-storage browser tools.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-josephvincenp2804.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://josephvincenp2804.github.io/myprofile/)
-[![PDF11 Live](https://img.shields.io/badge/Featured_App-PDF11_Live-e11d48?style=for-the-badge&logo=vercel&logoColor=white)](https://pdf11-gilt.vercel.app)
-
-</div>
-
----
-
-## Featured Projects
-
-| Project | Stack | Description | Links |
-| :--- | :--- | :--- | :--- |
-| **[PDF11](https://github.com/josephvincenp2804/PDF11)** | Next.js · TypeScript · Tailwind · PWA | Fast, minimalist, zero-storage PDF suite (Target KB/MB compression, merge, split, convert, encrypt) running 100% in the browser. | [Live](https://pdf11-gilt.vercel.app) · [Code](https://github.com/josephvincenp2804/PDF11) |
-| **[Audit Log Report System](https://github.com/josephvincenp2804/Audit-Log-Report-Generation-System)** | Flutter · Dart · FastAPI · Python | Full-stack audit log report generator for automated compliance reporting. | [Code](https://github.com/josephvincenp2804/Audit-Log-Report-Generation-System) |
-| **[Payment Collection App](https://github.com/josephvincenp2804/Payment-App-Frontend)** | React Native · Expo · Express · Prisma · PostgreSQL | Cross-platform loan & EMI payment app split into a mobile [Frontend](https://github.com/josephvincenp2804/Payment-App-Frontend) and REST API [Backend](https://github.com/josephvincenp2804/Payment-App-Backend). | [App](https://github.com/josephvincenp2804/Payment-App-Frontend) · [API](https://github.com/josephvincenp2804/Payment-App-Backend) |
-| **[FeedbackIQ](https://github.com/josephvincenp2804/Building-Feedback-Analysis-System)** | MongoDB · Express · React · Node.js | Smart full-stack MERN feedback collection and analysis system. | [Code](https://github.com/josephvincenp2804/Building-Feedback-Analysis-System) |
-| **[Smart E-Commerce](https://github.com/josephvincenp2804/smart-ecom-r)** | React · Python · Docker · Microservices | Full-stack checkout platform with React UI and polyglot microservices ([smart-ecom-c](https://github.com/josephvincenp2804/smart-ecom-c)). | [Full-Stack](https://github.com/josephvincenp2804/smart-ecom-r) · [Services](https://github.com/josephvincenp2804/smart-ecom-c) |
-| **[Secure Health API](https://github.com/josephvincenp2804/secure-health-api)** | Python · Docker · Jenkins · TLS | Containerized healthcare API with TLS certs, key rotation, Jenkins CI, and monitoring. | [Code](https://github.com/josephvincenp2804/secure-health-api) |
-
-### More Projects & Experiments
-
-| Project | Stack | Summary |
-| :--- | :--- | :--- |
-| **[Course Platform](https://github.com/josephvincenp2804/course-frontend-joseph)** | React · Vite · Python · K8s · AWS | Course dashboard ([Frontend](https://github.com/josephvincenp2804/course-frontend-joseph)) + containerized [course-service](https://github.com/josephvincenp2804/course-service) with CodeBuild & K8s manifest. |
-| **[pipeline_aws](https://github.com/josephvincenp2804/pipeline_aws)** | AWS CodeBuild · CodeDeploy | AWS CI/CD deployment pipeline template (`buildspec.yml` / `appspec.yml`). |
-| **[uzchat](https://github.com/josephvincenp2804/uzchat)** | WebRTC · JavaScript · HTML | Serverless peer-to-peer browser chat with direct client connections. |
-| **[GenCheckPass](https://github.com/josephvincenp2804/GenCheckPass)** | Python · Flask | Random secure password generator and password strength checker. |
-| **[todo-app](https://github.com/josephvincenp2804/todo-app)** | JavaScript · Full-Stack · Vercel | Task manager web app — [Live Demo](https://todo-app-coral-seven-85.vercel.app). |
-| **[tic-tac-toe-web](https://github.com/josephvincenp2804/tic-tac-toe-web)** | Python · Flask | Clean browser-based Tic-Tac-Toe game. |
-
----
-
-## Tech Stack
-
-**Frontend & Mobile**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=josephvincenp2804&show_icons=true&hide_border=true&bg_color=00000000&title_color=e11d48&icon_color=e11d48&text_color=71717a" alt="Joseph's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josephvincenp2804&layout=compact&hide_border=true&bg_color=00000000&title_color=e11d48&text_color=71717a&langs_count=8" alt="Top Languages" />
+<a href="https://josephvincenp2804.github.io/myprofile/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://pdf11-gilt.vercel.app"><img src="https://img.shields.io/badge/PDF11-Live_App-e11d48?style=for-the-badge&logo=vercel&logoColor=white" alt="PDF11 Live" /></a>
+&nbsp;
+<a href="https://pdf11-gilt.vercel.app/img"><img src="https://img.shields.io/badge/IMG11-Live_App-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="IMG11 Live" /></a>
 
 </div>
 
----
+<br />
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+### ✦ The 11 Suite — Zero-Storage Browser Tools
+
+> Two minimalist, 100% client-side utility suites built to feel instant, private, and free of upload limits.
+
+<div align="center">
+  <img src="./assets/suite-11.svg" alt="PDF11 and IMG11 — Zero-Storage Browser Suites" width="100%" />
+</div>
+
+<br />
 
 <div align="center">
 
-[Portfolio](https://josephvincenp2804.github.io/myprofile/) · [GitHub](https://github.com/josephvincenp2804)
+**[Launch PDF11 ↗](https://pdf11-gilt.vercel.app)** &nbsp;·&nbsp; [PDF11 Code](https://github.com/josephvincenp2804/PDF11)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+**[Launch IMG11 ↗](https://pdf11-gilt.vercel.app/img)** &nbsp;·&nbsp; [IMG11 Code](https://github.com/josephvincenp2804/IMG11)
 
+</div>
+
+<br />
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+### ✦ Selected Builds
+
+- **<a href="https://github.com/josephvincenp2804/Audit-Log-Report-Generation-System">Audit Log Report System</a>** — Automated compliance reporting built across mobile and API.<br />
+  <sub>`Flutter` · `Dart` · `FastAPI` · `Python` &nbsp;—&nbsp; [Repository ↗](https://github.com/josephvincenp2804/Audit-Log-Report-Generation-System)</sub>
+
+- **<a href="https://github.com/josephvincenp2804/Payment-App-Frontend">Payment Collection App</a>** — Cross-platform loan & EMI tracking with a dedicated REST backend.<br />
+  <sub>`React Native` · `Expo` · `Express` · `Prisma` · `PostgreSQL` &nbsp;—&nbsp; [Mobile App ↗](https://github.com/josephvincenp2804/Payment-App-Frontend) · [Backend API ↗](https://github.com/josephvincenp2804/Payment-App-Backend)</sub>
+
+- **<a href="https://github.com/josephvincenp2804/Building-Feedback-Analysis-System">FeedbackIQ</a>** — Smart feedback collection & analysis platform.<br />
+  <sub>`MongoDB` · `Express` · `React` · `Node.js` &nbsp;—&nbsp; [Repository ↗](https://github.com/josephvincenp2804/Building-Feedback-Analysis-System)</sub>
+
+- **<a href="https://github.com/josephvincenp2804/smart-ecom-r">Smart E-Commerce</a>** — Checkout storefront paired with polyglot cart, inventory, payment & discount microservices.<br />
+  <sub>`React` · `Python` · `Docker` · `Microservices` &nbsp;—&nbsp; [Frontend ↗](https://github.com/josephvincenp2804/smart-ecom-r) · [Services ↗](https://github.com/josephvincenp2804/smart-ecom-c)</sub>
+
+- **<a href="https://github.com/josephvincenp2804/secure-health-api">Secure Health API</a>** — Containerized healthcare service with TLS certificates, key rotation, Jenkins CI, and monitoring.<br />
+  <sub>`Python` · `Docker` · `Jenkins` · `TLS` &nbsp;—&nbsp; [Repository ↗](https://github.com/josephvincenp2804/secure-health-api)</sub>
+
+<br />
+
+### ✦ Labs & Playground
+
+<sub>
+  <a href="https://github.com/josephvincenp2804/course-frontend-joseph"><b>Course Platform</b></a> · React, Vite, K8s &amp; AWS (<a href="https://github.com/josephvincenp2804/course-service">service</a>)
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/josephvincenp2804/pipeline_aws"><b>pipeline_aws</b></a> · AWS CodeBuild &amp; CodeDeploy
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/josephvincenp2804/uzchat"><b>uzchat</b></a> · Serverless WebRTC P2P chat
+  <br /><br />
+  <a href="https://github.com/josephvincenp2804/GenCheckPass"><b>GenCheckPass</b></a> · Password generator &amp; strength checker
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://todo-app-coral-seven-85.vercel.app"><b>todo-app</b></a> · Full-stack task manager (<a href="https://github.com/josephvincenp2804/todo-app">code</a>)
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://github.com/josephvincenp2804/tic-tac-toe-web"><b>tic-tac-toe-web</b></a> · Flask browser game
+</sub>
+
+<br />
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+### ✦ Craft & Stack
+
+<div align="center">
+  <img src="./assets/stack.svg" alt="Tech Stack — Frontend & Mobile, Backend & Data, Cloud & DevOps" width="100%" />
+</div>
+
+<br />
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+### ✦ Snapshot
+
+<div align="center">
+
+<img height="162" src="https://github-readme-stats.vercel.app/api?username=josephvincenp2804&show_icons=true&hide_border=true&bg_color=00000000&title_color=0ea5e9&icon_color=f43f5e&text_color=71717a" alt="Joseph's GitHub Stats" />
+<img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josephvincenp2804&layout=compact&hide_border=true&bg_color=00000000&title_color=f43f5e&text_color=71717a&langs_count=8" alt="Top Languages" />
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Build fast, keep it private, ship clean" width="100%" />
 </div>
